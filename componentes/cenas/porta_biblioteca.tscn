@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bb5vnl1vjoayd"]
+
+[ext_resource type="Script" uid="uid://cng11a0ig0i30" path="res://componentes/scripts/porta_biblioteca.gd" id="1_1c512"]
+[ext_resource type="Texture2D" uid="uid://i4wopin8beb" path="res://terreno/sprites/porta_biblioteca.png" id="1_ju4mc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_diurl"]
+size = Vector2(10.625, 80.5)
+
+[node name="porta_biblioteca" type="Area2D" unique_id=131298962]
+position = Vector2(13, 12)
+script = ExtResource("1_1c512")
+_teleport_position = Vector2(539, 460)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1706955169]
+texture = ExtResource("1_ju4mc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=518193648]
+position = Vector2(0, 15)
+scale = Vector2(3.133452, -0.26394576)
+shape = SubResource("RectangleShape2D_diurl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

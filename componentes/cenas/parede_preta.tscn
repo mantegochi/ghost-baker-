@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bk02v8g3vw01c"]
+
+[ext_resource type="Script" uid="uid://dq76wh0bua1bm" path="res://componentes/cenas/parede_preta.gd" id="1_ni7l2"]
+[ext_resource type="Texture2D" uid="uid://cwdfgjf5m0mkh" path="res://terreno/sprites/p#U00e1rede_preta.png" id="2_65ndf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_diurl"]
+size = Vector2(16.5, 48)
+
+[node name="parede_preta" type="Area2D" unique_id=131298962]
+script = ExtResource("1_ni7l2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1706955169]
+texture = ExtResource("2_65ndf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=518193648]
+position = Vector2(-21.25, 8)
+shape = SubResource("RectangleShape2D_diurl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bkbu1pqm5tgo5"]
+
+[ext_resource type="Script" uid="uid://bfy88cbc0c0ci" path="res://componentes/scripts/inventario.gd" id="1_b80b6"]
+[ext_resource type="Texture2D" uid="uid://4vkxtcxtmhvh" path="res://terreno/sprites/avental.png" id="2_o08ef"]
+
+[node name="inventario" type="CanvasLayer" unique_id=420797043]
+script = ExtResource("1_b80b6")
+
+[node name="inventario1" type="Control" parent="." unique_id=354744060]
+process_mode = 3
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="avental" type="TextureRect" parent="inventario1" unique_id=678158590]
+layout_mode = 0
+offset_left = -1.0
+offset_right = 191.0
+offset_bottom = 192.0
+texture = ExtResource("2_o08ef")
+stretch_mode = 5

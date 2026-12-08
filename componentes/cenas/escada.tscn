@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c7t615n571rl"]
+
+[ext_resource type="Texture2D" uid="uid://dwiu6wadftqmc" path="res://terreno/sprites/escada.png" id="1_asrkj"]
+[ext_resource type="Script" uid="uid://cc0mcb0pue0a7" path="res://componentes/scripts/escada.gd" id="1_wra62"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_diurl"]
+size = Vector2(17, 47)
+
+[node name="escada" type="Area2D" unique_id=131298962]
+script = ExtResource("1_wra62")
+_teleport_position = Vector2(580, 138)
+limites_camera = Rect2(512, 0, 511, 256)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1706955169]
+texture = ExtResource("1_asrkj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=518193648]
+position = Vector2(-27.5, 2.5)
+shape = SubResource("RectangleShape2D_diurl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

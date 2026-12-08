@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://qo74ao54uxpi"]
+
+[ext_resource type="Script" uid="uid://w3mocnd6wtrs" path="res://componentes/scripts/escada_corredor.gd" id="1_fr77s"]
+[ext_resource type="Texture2D" uid="uid://ckkk3juheht45" path="res://terreno/sprites/escada_cima.png" id="2_fr77s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_diurl"]
+size = Vector2(10.25, 23.75)
+
+[node name="escada_corredor" type="Area2D" unique_id=131298962]
+script = ExtResource("1_fr77s")
+_teleport_position = Vector2(275, 215)
+limites_camera = Rect2(-69, 19, 416, 255)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1706955169]
+position = Vector2(3, 1)
+scale = Vector2(1.0989584, 1.09375)
+texture = ExtResource("2_fr77s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=518193648]
+position = Vector2(34, 8)
+shape = SubResource("RectangleShape2D_diurl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

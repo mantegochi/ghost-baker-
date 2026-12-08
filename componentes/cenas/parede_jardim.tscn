@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b85ggu0t5ly1w"]
+
+[ext_resource type="Script" uid="uid://byyqn30rbty0k" path="res://componentes/cenas/parede_jardim.gd" id="1_rwf60"]
+[ext_resource type="Texture2D" uid="uid://cwdfgjf5m0mkh" path="res://terreno/sprites/p#U00e1rede_preta.png" id="2_67xv7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_diurl"]
+size = Vector2(16.5, 48)
+
+[node name="parede_jardim" type="Area2D" unique_id=131298962]
+position = Vector2(13, 12)
+script = ExtResource("1_rwf60")
+_teleport_position = Vector2(1431, 301)
+limites_camera = Rect2(1168, 0, 274, 544)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1706955169]
+texture = ExtResource("2_67xv7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=518193648]
+position = Vector2(22, 7)
+shape = SubResource("RectangleShape2D_diurl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

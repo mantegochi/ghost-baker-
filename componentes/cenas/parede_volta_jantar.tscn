@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bngkiny14rxq8"]
+
+[ext_resource type="Script" uid="uid://byn2qnugacvxr" path="res://componentes/scripts/parede_volta_jantar.gd" id="1_0uo6d"]
+[ext_resource type="Texture2D" uid="uid://cwdfgjf5m0mkh" path="res://terreno/sprites/p#U00e1rede_preta.png" id="1_e4in7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_diurl"]
+size = Vector2(10.625, 80.5)
+
+[node name="parede_volta_jantar" type="Area2D" unique_id=131298962]
+position = Vector2(13, 12)
+script = ExtResource("1_0uo6d")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1706955169]
+position = Vector2(0, -21.5)
+scale = Vector2(1, 1.6718751)
+texture = ExtResource("1_e4in7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=518193648]
+position = Vector2(-20.6875, -8.75)
+shape = SubResource("RectangleShape2D_diurl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

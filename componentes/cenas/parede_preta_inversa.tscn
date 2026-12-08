@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://1ynu6xy5jpg5"]
+
+[ext_resource type="Script" uid="uid://drvyb8u5in1h3" path="res://componentes/scripts/parede_preta_inversa.gd" id="1_yg86d"]
+[ext_resource type="Texture2D" uid="uid://cwdfgjf5m0mkh" path="res://terreno/sprites/p#U00e1rede_preta.png" id="2_adm4e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_diurl"]
+size = Vector2(16.5, 48)
+
+[node name="parede_preta_inversa" type="Area2D" unique_id=131298962]
+script = ExtResource("1_yg86d")
+_teleport_position = Vector2(966, 131)
+limites_camera = Rect2(512, 0, 511, 256)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1706955169]
+texture = ExtResource("2_adm4e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=518193648]
+position = Vector2(22, 7)
+shape = SubResource("RectangleShape2D_diurl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

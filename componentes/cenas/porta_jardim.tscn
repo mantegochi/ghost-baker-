@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c4op551utq6ic"]
+
+[ext_resource type="Script" uid="uid://chiobp802eosk" path="res://componentes/scripts/porta_jardim.gd" id="1_0t1wl"]
+[ext_resource type="Texture2D" uid="uid://dyqrxi3ojyqgl" path="res://terreno/sprites/porta_jardim.png" id="2_phba6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_diurl"]
+size = Vector2(16.5, 48)
+
+[node name="porta_jardim" type="Area2D" unique_id=131298962]
+script = ExtResource("1_0t1wl")
+_teleport_position = Vector2(1617, 303)
+limites_camera = Rect2(1600, 0, 480, 560)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1706955169]
+texture = ExtResource("2_phba6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=518193648]
+position = Vector2(-21, 0.9999995)
+scale = Vector2(1, 1.3390398)
+shape = SubResource("RectangleShape2D_diurl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

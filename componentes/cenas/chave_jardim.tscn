@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bjcy4owqp2n4s"]
+
+[ext_resource type="Script" uid="uid://diud6s63gx4pa" path="res://componentes/scripts/chave_jardim.gd" id="1_mwtd1"]
+[ext_resource type="Texture2D" uid="uid://dtcexjj0j8qju" path="res://terreno/sprites/chave.png" id="2_i1166"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0i88t"]
+size = Vector2(35, 8)
+
+[node name="chave_jardim" type="Area2D" unique_id=1823801]
+script = ExtResource("1_mwtd1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=243895171]
+position = Vector2(1.9062508, -2.3841858e-07)
+scale = Vector2(0.6191407, 0.54687506)
+texture = ExtResource("2_i1166")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1270813903]
+position = Vector2(9.5, -1)
+shape = SubResource("RectangleShape2D_0i88t")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
