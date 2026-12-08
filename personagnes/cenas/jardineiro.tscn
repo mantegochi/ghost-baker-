@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://bejowj8tdojyv"]
+
+[ext_resource type="Script" uid="uid://cjainjfccrebk" path="res://personagnes/scripts/jardineiro.gd" id="1_mp42t"]
+[ext_resource type="Texture2D" uid="uid://djnfwv2it7h66" path="res://personagnes/sprites/jardineiro.png" id="2_sunsf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ckb4l"]
+size = Vector2(20, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mbgjp"]
+atlas = ExtResource("2_sunsf")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d7pj5"]
+atlas = ExtResource("2_sunsf")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kb76g"]
+atlas = ExtResource("2_sunsf")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t30dv"]
+atlas = ExtResource("2_sunsf")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w8k4d"]
+atlas = ExtResource("2_sunsf")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n1ygx"]
+atlas = ExtResource("2_sunsf")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0i88t"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mbgjp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d7pj5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kb76g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t30dv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w8k4d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n1ygx")
+}],
+"loop": 1,
+"name": &"parado",
+"speed": 8.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mp42t"]
+content_margin_left = 18.0
+content_margin_top = 12.0
+content_margin_right = 18.0
+content_margin_bottom = 12.0
+bg_color = Color(0.0156863, 0.0156863, 0.0156863, 0.96)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="jardineiro" type="Node2D" unique_id=229516688]
+script = ExtResource("1_mp42t")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1986406555]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2100821766]
+position = Vector2(-1, 1)
+shape = SubResource("RectangleShape2D_ckb4l")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1690120628]
+position = Vector2(0, -5)
+scale = Vector2(1.125, 1.1875)
+sprite_frames = SubResource("SpriteFrames_0i88t")
+animation = &"parado"
+autoplay = "parado"
+frame_progress = 0.5143886
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1091982259]
+
+[node name="Panel" type="Panel" parent="CanvasLayer" unique_id=799607924]
+anchors_preset = -1
+anchor_top = 0.43333334
+anchor_right = 1.0
+anchor_bottom = 0.8333333
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_mp42t")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="CanvasLayer/Panel" unique_id=1280898251]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.01875
+anchor_top = 0.11111111
+anchor_right = 0.984375
+anchor_bottom = 0.875
+offset_top = -7.0
+offset_bottom = 7.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 1
+vertical_alignment = 1
+autowrap_mode = 3
+metadata/_edit_use_anchors_ = true
+
+[connection signal="area_shape_exited" from="Area2D" to="." method="_on_area_2d_area_shape_exited"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

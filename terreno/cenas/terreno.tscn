@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bsacqwkjsrh24"]
+
+[ext_resource type="Texture2D" uid="uid://dlnk6td4t585c" path="res://terreno/sprites/piso.png" id="1_vuh0i"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jq4sg"]
+texture = ExtResource("1_vuh0i")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_side = 0
+0:0/0/terrains_peering_bit/bottom_right_corner = 0
+0:0/0/terrains_peering_bit/bottom_side = 0
+0:0/0/terrains_peering_bit/bottom_left_corner = 0
+0:0/0/terrains_peering_bit/left_side = 0
+0:0/0/terrains_peering_bit/top_left_corner = 0
+0:0/0/terrains_peering_bit/top_side = 0
+0:0/0/terrains_peering_bit/top_right_corner = 0
+
+[sub_resource type="TileSet" id="TileSet_0i88t"]
+tile_size = Vector2i(32, 32)
+terrain_set_0/mode = 0
+terrain_set_0/terrain_0/name = "Terrain 0"
+terrain_set_0/terrain_0/color = Color(0, 0, 0, 1)
+sources/1 = SubResource("TileSetAtlasSource_jq4sg")
+
+[node name="cozinha" type="TileMapLayer" unique_id=1542198036]
+tile_set = SubResource("TileSet_0i88t")

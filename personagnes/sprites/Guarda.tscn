@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://cvga5ptypeucq"]
+
+[ext_resource type="Script" uid="uid://b6gw8dcf1bqfi" path="res://novidades/NPCMissao.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://tt0luphl206k" path="res://personagnes/sprites/guarda.png" id="3_g5rh5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1a5m2"]
+atlas = ExtResource("3_g5rh5")
+region = Rect2(0, 0, 32, 31)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k00ml"]
+atlas = ExtResource("3_g5rh5")
+region = Rect2(32, 0, 32, 31)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q8exk"]
+atlas = ExtResource("3_g5rh5")
+region = Rect2(64, 0, 32, 31)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gc6xu"]
+atlas = ExtResource("3_g5rh5")
+region = Rect2(96, 0, 32, 31)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gmdx6"]
+atlas = ExtResource("3_g5rh5")
+region = Rect2(128, 0, 32, 31)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_28vc1"]
+atlas = ExtResource("3_g5rh5")
+region = Rect2(160, 0, 32, 31)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0i88t"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1a5m2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k00ml")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q8exk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gc6xu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gmdx6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_28vc1")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Guarda" type="Node2D" unique_id=1931718792]
+script = ExtResource("1")
+papel = "guarda"
+sprite = ExtResource("3_g5rh5")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1000587437]
+sprite_frames = SubResource("SpriteFrames_0i88t")
+autoplay = "default"
+frame_progress = 0.7561639

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bxryv8arqjroy"]
+
+[ext_resource type="Script" uid="uid://ct7s7qs75d86f" path="res://novidades/Rosquinha.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bwmi0o2okndbn" path="res://ghost_baker_battle/sprites/mini_rosqinha.png" id="2_x46ft"]
+
+[node name="Rosquinha" type="Area2D" unique_id=1843419303]
+script = ExtResource("1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=778063920]
+position = Vector2(-9.536743e-07, -9.536743e-07)
+scale = Vector2(0.625, 0.6875)
+texture = ExtResource("2_x46ft")

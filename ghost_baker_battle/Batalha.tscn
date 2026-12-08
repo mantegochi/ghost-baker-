@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dj5kg88joijjg"]
+
+[ext_resource type="Script" uid="uid://8gt145iv1p6m" path="res://ghost_baker_battle/Batalha.gd" id="1"]
+
+[node name="Batalha" type="Control" unique_id=493911316]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1")

@@ -1,0 +1,12 @@
+GHOST BAKER - ATUALIZAÇÃO DE MISSÕES
+
+IMPORTANTE: As posições dos NPCs e das 10 rosquinhas são provisórias. Ajuste no editor conforme as estantes, balcão, portas e colisões reais do seu mapa.
+Bibliotecaria: (2315,110), Guarda: (650,140), Cookie guarda: (175,110), rosquinhas: x 2175..2530.
+O guarda usa um sprite PROVISÓRIO recolorido do Rei, porque o spritesheet do Guarda não foi anexado. Troque em novidades/Guarda.tscn.
+O Cookie do Guarda é um item separado do Cookie do Jardineiro para não quebrar a missão existente.
+O combate agora chama o autoload TransicaoBatalha e usa a arena nova.
+Ainda é necessário testar no editor Godot e ajustar coordenadas/câmera, especialmente biblioteca, guarda e portas.
+
+Guarda agora possui colisão física enquanto bloqueia a passagem.
+Cookie Chefe do jardim exibe uma fala antes do encontro e usa seu sprite de 4 quadros.
+Não foi possível executar testes de Godot neste ambiente; valide na sua versão instalada.

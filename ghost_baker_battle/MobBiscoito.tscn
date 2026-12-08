@@ -1,0 +1,169 @@
+[gd_scene load_steps=36 format=3]
+
+[ext_resource type="Script" path="res://ghost_baker_battle/MobBiscoito.gd" id="1"]
+[ext_resource type="Texture2D" path="res://ghost_baker_battle/sprites/biscoito.png" id="2"]
+
+[sub_resource type="CircleShape2D" id="vision"]
+radius = 115.0
+
+[sub_resource type="CircleShape2D" id="body"]
+radius = 11.0
+
+[sub_resource type="AtlasTexture" id="f0_0"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f0_1"]
+atlas = ExtResource("2")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f0_2"]
+atlas = ExtResource("2")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f0_3"]
+atlas = ExtResource("2")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f1_0"]
+atlas = ExtResource("2")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f1_1"]
+atlas = ExtResource("2")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f1_2"]
+atlas = ExtResource("2")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f1_3"]
+atlas = ExtResource("2")
+region = Rect2(96, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f2_0"]
+atlas = ExtResource("2")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f2_1"]
+atlas = ExtResource("2")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f2_2"]
+atlas = ExtResource("2")
+region = Rect2(64, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f2_3"]
+atlas = ExtResource("2")
+region = Rect2(96, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f3_0"]
+atlas = ExtResource("2")
+region = Rect2(0, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f3_1"]
+atlas = ExtResource("2")
+region = Rect2(32, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f3_2"]
+atlas = ExtResource("2")
+region = Rect2(64, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f3_3"]
+atlas = ExtResource("2")
+region = Rect2(96, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f4_0"]
+atlas = ExtResource("2")
+region = Rect2(0, 128, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f4_1"]
+atlas = ExtResource("2")
+region = Rect2(32, 128, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f4_2"]
+atlas = ExtResource("2")
+region = Rect2(64, 128, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f4_3"]
+atlas = ExtResource("2")
+region = Rect2(96, 128, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f5_0"]
+atlas = ExtResource("2")
+region = Rect2(0, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f5_1"]
+atlas = ExtResource("2")
+region = Rect2(32, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f5_2"]
+atlas = ExtResource("2")
+region = Rect2(64, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f5_3"]
+atlas = ExtResource("2")
+region = Rect2(96, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f6_0"]
+atlas = ExtResource("2")
+region = Rect2(0, 192, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f6_1"]
+atlas = ExtResource("2")
+region = Rect2(32, 192, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f6_2"]
+atlas = ExtResource("2")
+region = Rect2(64, 192, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f6_3"]
+atlas = ExtResource("2")
+region = Rect2(96, 192, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f7_0"]
+atlas = ExtResource("2")
+region = Rect2(0, 224, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f7_1"]
+atlas = ExtResource("2")
+region = Rect2(32, 224, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f7_2"]
+atlas = ExtResource("2")
+region = Rect2(64, 224, 32, 32)
+
+[sub_resource type="AtlasTexture" id="f7_3"]
+atlas = ExtResource("2")
+region = Rect2(96, 224, 32, 32)
+
+[sub_resource type="SpriteFrames" id="frames"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("f0_0")}, {"duration": 1.0, "texture": SubResource("f0_1")}, {"duration": 1.0, "texture": SubResource("f0_2")}, {"duration": 1.0, "texture": SubResource("f0_3")}], "loop": true, "name": &"frente", "speed": 7.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("f1_0")}, {"duration": 1.0, "texture": SubResource("f1_1")}, {"duration": 1.0, "texture": SubResource("f1_2")}, {"duration": 1.0, "texture": SubResource("f1_3")}], "loop": true, "name": &"esquerda", "speed": 7.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("f2_0")}, {"duration": 1.0, "texture": SubResource("f2_1")}, {"duration": 1.0, "texture": SubResource("f2_2")}, {"duration": 1.0, "texture": SubResource("f2_3")}], "loop": true, "name": &"direita", "speed": 7.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("f3_0")}, {"duration": 1.0, "texture": SubResource("f3_1")}, {"duration": 1.0, "texture": SubResource("f3_2")}, {"duration": 1.0, "texture": SubResource("f3_3")}], "loop": true, "name": &"costas", "speed": 7.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("f4_0")}, {"duration": 1.0, "texture": SubResource("f4_1")}, {"duration": 1.0, "texture": SubResource("f4_2")}, {"duration": 1.0, "texture": SubResource("f4_3")}], "loop": true, "name": &"frente_alt", "speed": 7.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("f5_0")}, {"duration": 1.0, "texture": SubResource("f5_1")}, {"duration": 1.0, "texture": SubResource("f5_2")}, {"duration": 1.0, "texture": SubResource("f5_3")}], "loop": true, "name": &"esquerda_alt", "speed": 7.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("f6_0")}, {"duration": 1.0, "texture": SubResource("f6_1")}, {"duration": 1.0, "texture": SubResource("f6_2")}, {"duration": 1.0, "texture": SubResource("f6_3")}], "loop": true, "name": &"direita_alt", "speed": 7.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("f7_0")}, {"duration": 1.0, "texture": SubResource("f7_1")}, {"duration": 1.0, "texture": SubResource("f7_2")}, {"duration": 1.0, "texture": SubResource("f7_3")}], "loop": true, "name": &"costas_alt", "speed": 7.0}]
+
+[node name="MobBiscoito" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("frames")
+animation = &"frente"
+autoplay = "frente"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("body")
+
+[node name="Visao" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 1
+monitoring = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Visao"]
+shape = SubResource("vision")

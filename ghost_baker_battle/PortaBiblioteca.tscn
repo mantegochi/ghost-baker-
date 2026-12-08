@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cces28n8jyvfb"]
+
+[ext_resource type="Script" uid="uid://bnah0uga3l0mm" path="res://ghost_baker_battle/PortaBiblioteca.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dyqrxi3ojyqgl" path="res://terreno/sprites/porta_jardim.png" id="2_enpc0"]
+
+[sub_resource type="RectangleShape2D" id="col"]
+size = Vector2(11, 66)
+
+[node name="PortaBiblioteca" type="Area2D" unique_id=2075575460]
+collision_layer = 0
+script = ExtResource("1")
+destino = Vector2(1013, 464)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=817976747]
+position = Vector2(-7.25, 10.75)
+scale = Vector2(0.85937494, 0.94531244)
+texture = ExtResource("2_enpc0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1411358104]
+position = Vector2(5.5, 14)
+shape = SubResource("col")

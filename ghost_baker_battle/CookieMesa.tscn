@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://6hxo0q14ny13"]
+
+[ext_resource type="Script" uid="uid://di84ixjashk7t" path="res://ghost_baker_battle/CookieMesa.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dbbxhofnp8o71" path="res://terreno/sprites/mesa_cookei.png" id="2_bpdfm"]
+
+[sub_resource type="CircleShape2D" id="col"]
+radius = 19.0
+
+[node name="CookieMesa" type="Area2D" unique_id=55372951]
+collision_layer = 0
+script = ExtResource("1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=499070817]
+position = Vector2(8, -14)
+scale = Vector2(0.921875, 0.9804687)
+texture = ExtResource("2_bpdfm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=230605932]
+position = Vector2(0, -5)
+shape = SubResource("col")
+
+[node name="Label" type="Label" parent="." unique_id=1632899908]
+visible = false
+offset_left = -12.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 3.0
